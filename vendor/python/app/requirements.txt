@@ -10,4 +10,4 @@ dataclasses==0.8; python_version < '3.7'
 idna==3.22
 PyYAML==6.0.5
 requests==2.34.2
-urllib3==2.8.0
+urllib3==2.8.1
